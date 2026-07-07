@@ -1,0 +1,9 @@
+[submodule "LoL-notes"]
+	path = LoL-notes
+	url = https://github.com/rwendell/LoL-notes
+[submodule "SF6-notes"]
+	path = SF6-notes
+	url = https://github.com/rwendell/SF6-notes
+[submodule "Melee-notes"]
+	path = Melee-notes
+	url = https://github.com/rwendell/Melee-notes
