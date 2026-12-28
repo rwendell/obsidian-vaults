@@ -1,0 +1,238 @@
+{
+  "main": {
+    "id": "969af8c685f739f4",
+    "type": "split",
+    "children": [
+      {
+        "id": "95c23e6c23992866",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "16ede6bf3f231db8",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Characters/Giovanna/Lessons/1. Basics.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": false
+              },
+              "icon": "lucide-file",
+              "title": "1. Basics"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "fde65a8e090bfcb9",
+    "type": "split",
+    "children": [
+      {
+        "id": "84064a608b1295c9",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "950c56ff5e6aaf9a",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "71b1f5dd6bfa6858",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "6fc1ec7069c6e0d2",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "bc282f878ecdda84",
+    "type": "split",
+    "children": [
+      {
+        "id": "0a138a690b8cf00f",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "bc8770c214b9907a",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "res/templates/daily_notes_template.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for daily_notes_template"
+            }
+          },
+          {
+            "id": "b018c8ba4f4764d3",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "res/templates/daily_notes_template.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from daily_notes_template"
+            }
+          },
+          {
+            "id": "5223ca192d3dd8f9",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "0cb757468952bd63",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "d6b685709a8175bc",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "res/templates/daily_notes_template.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of daily_notes_template"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "callout-manager:Insert Callout": false,
+      "templater-obsidian:Templater": false,
+      "obsidian-git:Open Git source control": false,
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "16ede6bf3f231db8",
+  "lastOpenFiles": [
+    "Reference.md",
+    "Practice Notes/2026/July/23rd Thursday.md",
+    "res/templates/daily_notes_template.md",
+    "Practice Notes/2026/July",
+    "Health/Excercises.md",
+    "res/attachments/Underhand Stretch.gif",
+    "res/attachments/Twiddle Dee Dee.gif",
+    "res/attachments/Thumb Sweep.gif",
+    "res/attachments/Thumb Push.gif",
+    "res/attachments/Thumb Pull.gif",
+    "res/attachments/The Block.gif",
+    "res/attachments/Open Handed Stretch Up.gif",
+    "res/attachments/Handshake.gif",
+    "res/attachments/Hands Down.gif",
+    "res/attachments/Hammer Nail.gif",
+    "res/attachments/Game_20250217T000307.slp",
+    "res/attachments/Game_20250217T000041.slp",
+    "res/attachments/Game_20250216T235822.slp",
+    "res/attachments",
+    "Health/Stretches.md",
+    "Health/Warm Ups.md",
+    "Characters/Giovanna/Reference.md",
+    "Game Knowledge/Drive System.md",
+    "Characters/Giovanna/Gameplan.md",
+    "Characters/Giovanna/Combos.md",
+    "Welcome.md",
+    "Health",
+    "Game Knowledge",
+    "Characters/Giovanna/Lessons/1. Basics.md",
+    "Characters/Giovanna/Lessons",
+    "Characters/Giovanna",
+    "Characters/Cammy/Lessons/Lesson 7 - Advanced Cammy Tech.md",
+    "Characters/Cammy/Lessons/Lesson 6 - Advanced Knockdown.md",
+    "Characters/Cammy/Lessons/Lesson 5 - Whiff Punish & Counter Poke.md",
+    "Characters/Cammy/Lessons/Lesson 4 - Situational Combos.md",
+    "Characters/Cammy/Lessons/Lesson 3 - Drive Rush & DR Combos.md",
+    "Characters/Cammy/Lessons/Lesson 2 - Simple Gameplan.md",
+    "Characters/Cammy/Lessons/Lesson 1 - Basics.md",
+    "Characters/Cammy/Lessons",
+    "Characters/Cammy/Reference.md",
+    "Characters/Cammy/Gameplan.md",
+    "Characters/Cammy/Combos.md",
+    "Practice Notes/2026/July/16th Thursday.md",
+    "Practice Notes/2026/July/13th Monday.md",
+    "Practice Notes/2026/July/11th Saturday.md"
+  ]
+}

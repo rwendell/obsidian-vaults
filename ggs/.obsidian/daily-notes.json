@@ -1,0 +1,5 @@
+{
+  "template": "res/templates/daily_notes_template",
+  "format": "YYYY/MMMM/Do dddd",
+  "folder": "Practice Notes"
+}
